@@ -177,11 +177,13 @@ static BOOL NTBInvokeNetEaseMenuAction(NSArray<NSString *> *candidateItemTitles)
     btn.translatesAutoresizingMaskIntoConstraints = NO;
     btn.bordered = NO;
     btn.buttonType = NSButtonTypeMomentaryChange;
+    btn.title = @"";
+    btn.alternateTitle = @"";
+    btn.image = NTBSymbolImage(symbolName, 15.5, NSFontWeightMedium, YES);
     btn.imagePosition = NSImageOnly;
     btn.imageScaling = NSImageScaleProportionallyDown;
+    btn.contentTintColor = NSColor.whiteColor;
     btn.focusRingType = NSFocusRingTypeNone;
-    btn.image = NTBSymbolImage(symbolName, 14.5, NSFontWeightMedium, NO);
-    btn.title = label;
     btn.accessibilityLabel = label;
     btn.target = target;
     btn.action = action;
@@ -218,8 +220,8 @@ static BOOL NTBInvokeNetEaseMenuAction(NSArray<NSString *> *candidateItemTitles)
         self.layer.cornerRadius = 7.0;
         self.layer.masksToBounds = YES;
 
-        _playSymbol = NTBSymbolImage(@"play.fill", 15.0, NSFontWeightMedium, NO);
-        _pauseSymbol = NTBSymbolImage(@"pause.fill", 15.0, NSFontWeightMedium, NO);
+        _playSymbol = NTBSymbolImage(@"play.fill", 15.5, NSFontWeightMedium, YES);
+        _pauseSymbol = NTBSymbolImage(@"pause.fill", 15.5, NSFontWeightMedium, YES);
 
         NTBSegmentButton *prev = [NTBSegmentButton buttonWithSymbol:@"backward.end.fill"
                                                               label:@"上一首"
@@ -475,7 +477,7 @@ static BOOL NTBInvokeNetEaseMenuAction(NSArray<NSString *> *candidateItemTitles)
         NSTouchBarItemIdentifierFlexibleSpace,
     ];
 
-    NSImage *trayIcon = NTBSymbolImage(@"music.note", 16.0, NSFontWeightMedium, NO);
+    NSImage *trayIcon = NTBSymbolImage(@"music.note", 16.0, NSFontWeightMedium, YES);
     self.trayTouchBarItem = [NSButtonTouchBarItem buttonTouchBarItemWithIdentifier:kTrayItemID
                                                                              image:trayIcon
                                                                             target:self
