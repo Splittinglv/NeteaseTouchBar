@@ -8,6 +8,7 @@ app_dir="$build_dir/NeteaseTouchBar.app"
 
 rm -rf "$app_dir"
 mkdir -p "$app_dir/Contents/MacOS" "$app_dir/Contents/Resources"
+touch "$build_dir/.metadata_never_index"
 
 # 1. Compile event-driven MediaRemote stream bridge dylib
 /usr/bin/clang -dynamiclib -fobjc-arc -O2 -Wall -Wextra -isysroot "$sdk" -mmacosx-version-min=11.0 \
