@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>zh_CN</string>
+  <key>CFBundleDisplayName</key>
+  <string>NeteaseTouchBar</string>
+  <key>CFBundleExecutable</key>
+  <string>NeteaseTouchBar</string>
+  <key>CFBundleIdentifier</key>
+  <string>local.netease.touchbar</string>
+  <key>CFBundleName</key>
+  <string>NeteaseTouchBar</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0.0</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>LSMinimumSystemVersion</key>
+  <string>11.0</string>
+  <key>LSUIElement</key>
+  <true/>
+  <key>NSPrincipalClass</key>
+  <string>NSApplication</string>
+  <key>NSAccessibilityUsageDescription</key>
+  <string>NeteaseTouchBar 需要辅助功能权限，以在不抢占窗口焦点的情况下直接触发网易云音乐菜单中的上一首、播放/暂停和下一首。</string>
+</dict>
+</plist>
