@@ -471,10 +471,10 @@ static BOOL NTBInvokeNetEaseMenuAction(NSArray<NSString *> *candidateItemTitles)
     self.systemTouchBar = [[NSTouchBar alloc] init];
     self.systemTouchBar.delegate = self;
     self.systemTouchBar.defaultItemIdentifiers = @[
-        kControlsItemID,
         NSTouchBarItemIdentifierFlexibleSpace,
         kLyricItemID,
         NSTouchBarItemIdentifierFlexibleSpace,
+        kControlsItemID,
     ];
 
     NSImage *trayIcon = NTBSymbolImage(@"music.note", 16.0, NSFontWeightMedium, YES);
